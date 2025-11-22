@@ -1,0 +1,28 @@
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+h1, h2, h3 {
+  font-family: 'Montserrat', sans-serif;
+}
+
+p {
+  font-family: 'Roboto', sans-serif;
+}
+
+
+.bg-body-tertiary ,.btn-primary,.btn-success{
+  background-color: #2b6081;
+}
+.btn-primary:hover,.btn-success:hover{
+ background-color: #2b6081da;
+}
+.logo{
+  width: auto;
+  height: 50px;
+  
+}
+
+#numWatching{
+  color: #2b6081da;
+}
